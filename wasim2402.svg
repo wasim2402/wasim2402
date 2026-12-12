@@ -1,1 +1,127 @@
 
+<svg width="1200" height="650" viewBox="0 0 1200 650"
+     fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#888888"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+
+    <style>
+      .sans {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .serif {
+        font-family: Georgia, serif;
+        font-style: italic;
+      }
+      .fade {
+        animation: fadeIn 2s ease both;
+      }
+      .name {
+        animation: reveal 1.6s ease both;
+      }
+      .orbit {
+        transform-origin: 600px 310px;
+        animation: rotate 35s linear infinite;
+      }
+      .spark {
+        animation: blink 3s ease-in-out infinite;
+      }
+      .quote {
+        animation: fadeIn 2.5s ease both;
+      }
+
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @keyframes reveal {
+        from { opacity: 0; transform: translateY(35px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes rotate {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes blink {
+        0%, 100% { opacity: .3; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="650" fill="#050505"/>
+
+  <!-- Top metadata -->
+  <g class="fade">
+    <text x="55" y="57" fill="#EEEEEE"
+          font-size="13" letter-spacing="7" class="sans">
+      WASIM2402
+    </text>
+    <path d="M205 52 H1145" stroke="#444444" stroke-width="0.8"/>
+    <text x="1145" y="80" text-anchor="end"
+          fill="#777777" font-size="11" letter-spacing="2"
+          class="sans">EST. 2000</text>
+  </g>
+
+  <!-- Decorative orbit -->
+  <g class="orbit">
+    <ellipse cx="600" cy="310" rx="420" ry="190"
+             stroke="#777777" stroke-width="0.8"
+             opacity=".5" transform="rotate(-22 600 310)"/>
+    <circle cx="1020" cy="310" r="3" fill="white"/>
+  </g>
+
+  <!-- Main typography -->
+  <g class="name">
+    <text x="48" y="315" fill="url(#shine)"
+          font-size="205" letter-spacing="-13"
+          class="sans" font-weight="500">Wasim</text>
+
+    <text x="565" y="415" fill="#FFFFFF"
+          font-size="160" class="serif">Aktar</text>
+  </g>
+
+  <!-- Decorative star -->
+  <g class="spark" fill="#FFFFFF">
+    <path d="M1080 155 Q1085 180 1110 185 Q1085 190 1080 215 Q1075 190 1050 185 Q1075 180 1080 155Z"/>
+    <circle cx="180" cy="470" r="2"/>
+  </g>
+
+  <!-- Quote -->
+  <g class="quote">
+    <path d="M57 475 V565" stroke="#AAAAAA" stroke-width="1"/>
+    <text x="78" y="495" fill="#888888"
+          font-size="30" class="serif">“</text>
+    <text x="80" y="526" fill="#EEEEEE"
+          font-size="23" class="serif">
+      Dream bigger,
+    </text>
+    <text x="80" y="555" fill="#EEEEEE"
+          font-size="23" class="serif">
+      create better.
+    </text>
+  </g>
+
+  <!-- Bottom details -->
+  <g class="fade">
+    <path d="M750 555 H945" stroke="#555555"/>
+    <text x="965" y="560" fill="#BBBBBB"
+          font-size="12" letter-spacing="4"
+          class="sans">ALWAYS EXPLORING...</text>
+
+    <path d="M55 610 H1145" stroke="#333333"/>
+    <text x="55" y="632" fill="#666666"
+          font-size="10" letter-spacing="3"
+          class="sans">WASIM AKTAR</text>
+    <text x="1145" y="632" fill="#666666"
+          font-size="10" text-anchor="end"
+          letter-spacing="3" class="sans">2402 — ©</text>
+  </g>
+
+</svg>
+
