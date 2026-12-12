@@ -1,4 +1,6 @@
 
 <div align="center">
-  <img src="./wasim2402.svg" width="100%" alt="Wasim Aktar"/>
+  <img src="./wasim2402.svg" width="85%"
+       height="350"
+       alt="Wasim Aktar"/>
 </div>
